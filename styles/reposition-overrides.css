@@ -1,0 +1,23 @@
+/* Auto-generated reposition overrides — do not edit manually */
+
+img[src$="/airo-assets/uploads/logo-vertical-d26428e6.png"] {
+  object-fit: contain !important;
+  object-position: 50% 50% !important;
+  transform: scale(2.8000000000000016) !important;
+  transform-origin: 50% 50% !important;
+}
+
+:has(> img[src$="/airo-assets/uploads/logo-vertical-d26428e6.png"]) {
+  overflow: hidden;
+}
+
+img[src$="/airo-assets/images/pages/pricing/custom-options?_v=1791561761430&_t=1791565994004"] {
+  object-fit: contain !important;
+  object-position: 50% 50% !important;
+  transform: scale(1.799999999999999) !important;
+  transform-origin: 50% 50% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/pricing/custom-options?_v=1791561761430&_t=1791565994004"]) {
+  overflow: hidden;
+}

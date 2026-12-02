@@ -1,0 +1,1758 @@
+{
+  "pages/home/hero": {
+    "requestedSize": {
+      "width": 1920,
+      "height": 1080,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2267385442",
+    "searchQuery": "dramatic large red barn exterior rural Tennessee countryside",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1364072726",
+      "https://img1.wsimg.com/isteam/getty/1437493265",
+      "https://img1.wsimg.com/isteam/getty/2155453580",
+      "https://img1.wsimg.com/isteam/getty/1496528724"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:02:27.860Z",
+    "lastUpdated": "2026-10-02T19:02:27.860Z",
+    "gettyId": "2267385442",
+    "alternativeGettyIds": [
+      "1364072726",
+      "1437493265",
+      "2155453580",
+      "1496528724"
+    ]
+  },
+  "pages/home/cta-background": {
+    "requestedSize": {
+      "width": 1600,
+      "height": 700,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2155453580",
+    "searchQuery": "rural Tennessee farmland rolling hills golden hour landscape",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2267385442",
+      "https://img1.wsimg.com/isteam/getty/520241323",
+      "https://img1.wsimg.com/isteam/getty/1437493265"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:02:29.838Z",
+    "lastUpdated": "2026-10-02T19:02:29.838Z",
+    "gettyId": "2155453580",
+    "alternativeGettyIds": [
+      "2267385442",
+      "520241323",
+      "1437493265"
+    ]
+  },
+  "pages/home/service-equipment-storage": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2270716081",
+    "searchQuery": "metal equipment storage building farm machinery shed",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/174688053",
+      "https://img1.wsimg.com/isteam/getty/1483400562",
+      "https://img1.wsimg.com/isteam/getty/2229143623"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:02:31.663Z",
+    "lastUpdated": "2026-10-02T19:02:31.663Z",
+    "gettyId": "2270716081",
+    "alternativeGettyIds": [
+      "174688053",
+      "1483400562",
+      "2229143623"
+    ]
+  },
+  "pages/home/service-horse-barn": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2180296093",
+    "searchQuery": "horse barn interior wooden stalls rural farm",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2262102515",
+      "https://img1.wsimg.com/isteam/getty/2232575320",
+      "https://img1.wsimg.com/isteam/getty/1018355658"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:02:33.262Z",
+    "lastUpdated": "2026-10-02T19:02:33.262Z",
+    "gettyId": "2180296093",
+    "alternativeGettyIds": [
+      "2262102515",
+      "2232575320",
+      "1018355658"
+    ]
+  },
+  "pages/home/service-hay-barn": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2291822246",
+    "searchQuery": "hay barn storage agricultural structure farm",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2291817298",
+      "https://img1.wsimg.com/isteam/getty/2288898486",
+      "https://img1.wsimg.com/isteam/getty/2288898470"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:02:34.900Z",
+    "lastUpdated": "2026-10-02T19:02:34.900Z",
+    "gettyId": "2291822246",
+    "alternativeGettyIds": [
+      "2291817298",
+      "2288898486",
+      "2288898470"
+    ]
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-2fafa006.png",
+    "searchQuery": "",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-transparent-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png",
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/87d74798-2483-471a-922c-fbf340ae3c6a/horizontal-transparent-bc4faad0-24c8-4bed-9646-da08319d4c4d/logo-logo.png"
+    ],
+    "productMockupsMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/87d74798-2483-471a-922c-fbf340ae3c6a/horizontal-transparent-bc4faad0-24c8-4bed-9646-da08319d4c4d/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/87d74798-2483-471a-922c-fbf340ae3c6a/horizontal-mockup-mug-bc4faad0-24c8-4bed-9646-da08319d4c4d/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/87d74798-2483-471a-922c-fbf340ae3c6a/horizontal-mockup-card-bc4faad0-24c8-4bed-9646-da08319d4c4d/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/87d74798-2483-471a-922c-fbf340ae3c6a/horizontal-mockup-tshirt-bc4faad0-24c8-4bed-9646-da08319d4c4d/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/87d74798-2483-471a-922c-fbf340ae3c6a/horizontal-mockup-box-bc4faad0-24c8-4bed-9646-da08319d4c4d/logo-logo.png"
+        }
+      ],
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-transparent-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png": [
+        {
+          "type": "mug",
+          "label": "Mug",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-mug-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+        },
+        {
+          "type": "card",
+          "label": "Business Card",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-card-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+        },
+        {
+          "type": "tshirt",
+          "label": "T-Shirt",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-tshirt-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+        },
+        {
+          "type": "box",
+          "label": "Packaging",
+          "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-box-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+        }
+      ]
+    },
+    "productMockups": [
+      {
+        "type": "mug",
+        "label": "Mug",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-mug-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+      },
+      {
+        "type": "card",
+        "label": "Business Card",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-card-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+      },
+      {
+        "type": "tshirt",
+        "label": "T-Shirt",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-tshirt-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+      },
+      {
+        "type": "box",
+        "label": "Packaging",
+        "url": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/90265c48-16f4-4696-8ad4-1f32332e7457/horizontal-mockup-box-8bdde6f5-9891-4725-b0a5-f58645f122f8/logo-logo.png"
+      }
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-02T19:03:28.567Z",
+    "lastUpdated": "2026-10-02T19:13:31.287Z",
+    "surfaceMode": "dark",
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-horizontal-2fafa006.png",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-2fafa006.png": "qj0ir7sndk_1790968403524_file_cM4HCTftk8.jpg"
+    },
+    "uploadContentHash": "2fafa006071c60be3340dd2c14d74b77e4bb32a6ee582838a132ef0d4a61b570",
+    "naturalOrientation": "square"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-2fafa006.png",
+    "searchQuery": "",
+    "alternatives": [
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/ec9dcd32-322a-4687-84cb-22af61714455/session/6fba98a3-d6a6-48fa-a2fb-d196659fc8e0/favicon-transparent-8b09eecd-65b5-4cf2-a22e-882ccd01e51a/logo-logo.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-02T19:03:46.008Z",
+    "lastUpdated": "2026-10-02T19:13:31.288Z",
+    "surfaceMode": "dark",
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-favicon-2fafa006.png",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-favicon-2fafa006.png": "qj0ir7sndk_1790968403524_file_cM4HCTftk8.jpg"
+    },
+    "uploadContentHash": "2fafa006071c60be3340dd2c14d74b77e4bb32a6ee582838a132ef0d4a61b570"
+  },
+  "pages/home/cat-horse-barn": {
+    "requestedSize": {
+      "width": 500,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-ag-2-107c2cd9.jpg",
+    "searchQuery": "abandoned metal shed rural landscape",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-cat-horse-barn-0fdf44b4.jpg",
+      "https://img1.wsimg.com/isteam/getty/1441831912",
+      "https://img1.wsimg.com/isteam/getty/866389152",
+      "https://img1.wsimg.com/isteam/getty/2217699392",
+      "https://img1.wsimg.com/isteam/getty/2215271815"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-02T19:08:04.050Z",
+    "lastUpdated": "2026-10-16T03:06:00.014Z",
+    "alternativeGettyIds": [
+      "",
+      "1441831912",
+      "866389152",
+      "2217699392",
+      "2215271815"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-cat-horse-barn-0fdf44b4.jpg": "qj0ir7sndk_1791565255162_file_Kz8cBlLBdP.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/e3e7b89e385e1a298587c9f8f93bd56f.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-ag-2-107c2cd9.jpg",
+      "sourceBytes": 396842,
+      "requestedSize": {
+        "width": 500,
+        "height": 500,
+        "fit": "cover"
+      }
+    },
+    "caption": "abandoned metal shed rural landscape"
+  },
+  "pages/home/cat-hay-barn": {
+    "requestedSize": {
+      "width": 500,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1441831912",
+    "searchQuery": "hay barn exterior storage agricultural building",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/848104320",
+      "https://img1.wsimg.com/isteam/getty/2268356526",
+      "https://img1.wsimg.com/isteam/getty/2249778762"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:08:10.525Z",
+    "lastUpdated": "2026-10-02T19:08:10.525Z",
+    "gettyId": "1441831912",
+    "alternativeGettyIds": [
+      "848104320",
+      "2268356526",
+      "2249778762"
+    ]
+  },
+  "pages/home/cat-equipment": {
+    "requestedSize": {
+      "width": 500,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-commercial-1-f473dfe0.jpg",
+    "searchQuery": "metal roof building aerial view forest",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-cat-equipment-7a0c531d.jpg",
+      "https://img1.wsimg.com/isteam/getty/1658644150",
+      "https://img1.wsimg.com/isteam/getty/1443060018",
+      "https://img1.wsimg.com/isteam/getty/2228959927",
+      "https://img1.wsimg.com/isteam/getty/2268356526",
+      "https://img1.wsimg.com/isteam/getty/2227263280"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-02T19:08:19.852Z",
+    "lastUpdated": "2026-10-16T03:06:18.224Z",
+    "alternativeGettyIds": [
+      "",
+      "",
+      "1443060018",
+      "2228959927",
+      "2268356526",
+      "2227263280"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-cat-equipment-7a0c531d.jpg": "qj0ir7sndk_1791565294629_file_QVNWyusFLC.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/738c866b41d2eaca9ae13bef031e291d.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-commercial-1-f473dfe0.jpg",
+      "sourceBytes": 595556,
+      "requestedSize": {
+        "width": 500,
+        "height": 500,
+        "fit": "cover"
+      }
+    },
+    "caption": "metal roof building aerial view forest"
+  },
+  "pages/home/cat-custom": {
+    "requestedSize": {
+      "width": 500,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/476777316",
+    "searchQuery": "custom barn construction framing building rural property",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1453671512",
+      "https://img1.wsimg.com/isteam/getty/1646901845",
+      "https://img1.wsimg.com/isteam/getty/959642574"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-02T19:08:28.091Z",
+    "lastUpdated": "2026-10-02T19:08:28.091Z",
+    "gettyId": "476777316",
+    "alternativeGettyIds": [
+      "1453671512",
+      "1646901845",
+      "959642574"
+    ]
+  },
+  "logo/primary": {
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-primary-2fafa006.png",
+    "surfaceMode": "dark",
+    "currentUrl": "/airo-assets/uploads/logo-primary-2fafa006.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/logo-primary-b5c8bfb3.png"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-primary-b5c8bfb3.png": "qj0ir7sndk_1790968020123_file_Tn5eummbC5.png",
+      "/airo-assets/uploads/logo-primary-2fafa006.png": "qj0ir7sndk_1790968403524_file_cM4HCTftk8.jpg"
+    },
+    "uploadContentHash": "2fafa006071c60be3340dd2c14d74b77e4bb32a6ee582838a132ef0d4a61b570",
+    "createdAt": "2026-10-02T19:11:08.037Z",
+    "lastUpdated": "2026-10-02T19:13:31.288Z",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "darkSurfaceUrl": "/airo-assets/uploads/logo-vertical-d26428e6.png",
+    "surfaceMode": "dark",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-d26428e6.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [
+      "/airo-assets/uploads/logo-vertical-ae54c839.png"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-vertical-ae54c839.png": "qj0ir7sndk_1790968020123_file_Tn5eummbC5.png",
+      "/airo-assets/uploads/logo-vertical-d26428e6.png": "qj0ir7sndk_1790968403524_file_cM4HCTftk8.jpg"
+    },
+    "uploadContentHash": "2fafa006071c60be3340dd2c14d74b77e4bb32a6ee582838a132ef0d4a61b570",
+    "createdAt": "2026-10-02T19:11:08.037Z",
+    "lastUpdated": "2026-10-20T17:22:12.149Z",
+    "naturalOrientation": "vertical"
+  },
+  "pages/home/cat-barndominium": {
+    "requestedSize": {
+      "width": 500,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-cat-barndominium-78239f94.jpg",
+    "searchQuery": "modern farmhouse with metal roof garage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1181159412",
+      "https://img1.wsimg.com/isteam/getty/2217699392",
+      "https://img1.wsimg.com/isteam/getty/2210564569",
+      "https://img1.wsimg.com/isteam/getty/1500378485"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-02T19:18:49.799Z",
+    "lastUpdated": "2026-10-09T17:01:15.371Z",
+    "alternativeGettyIds": [
+      "",
+      "1181159412",
+      "2217699392",
+      "2210564569",
+      "1500378485"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-cat-barndominium-78239f94.jpg": "qj0ir7sndk_1791565274825_file_2mLLpzYzuu.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/8131bad8aee26bbd0d59dc7728c4e177.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-cat-barndominium-78239f94.jpg",
+      "sourceBytes": 364031,
+      "requestedSize": {
+        "width": 500,
+        "height": 500,
+        "fit": "cover"
+      }
+    },
+    "caption": "modern farmhouse with metal roof driveway"
+  },
+  "pages/pricing/card-40x40": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2180547833",
+    "searchQuery": "40x40 pole barn metal building exterior farm",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1508897428",
+      "https://img1.wsimg.com/isteam/getty/144209999"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:02:36.072Z",
+    "lastUpdated": "2026-10-09T16:02:36.072Z",
+    "gettyId": "2180547833",
+    "alternativeGettyIds": [
+      "1508897428",
+      "144209999"
+    ]
+  },
+  "pages/pricing/commercial-hero": {
+    "requestedSize": {
+      "width": 1400,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1658644150",
+    "searchQuery": "outdoor self storage units facility exterior metal buildings",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1683352939",
+      "https://img1.wsimg.com/isteam/getty/671383066",
+      "https://img1.wsimg.com/isteam/getty/1311091110",
+      "https://img1.wsimg.com/isteam/getty/472294660"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:02:37.004Z",
+    "lastUpdated": "2026-10-09T16:38:20.603Z",
+    "gettyId": "1658644150",
+    "alternativeGettyIds": [
+      "1683352939",
+      "671383066",
+      "1311091110",
+      "472294660"
+    ]
+  },
+  "pages/pricing/card-30x40": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1442883171",
+    "searchQuery": "small pole barn 30x40 metal building farm storage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1508897428",
+      "https://img1.wsimg.com/isteam/getty/2289370197"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:02:38.447Z",
+    "lastUpdated": "2026-10-09T16:02:38.447Z",
+    "gettyId": "1442883171",
+    "alternativeGettyIds": [
+      "1508897428",
+      "2289370197"
+    ]
+  },
+  "pages/pricing/ag-hero": {
+    "requestedSize": {
+      "width": 1400,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/160112553",
+    "searchQuery": "agricultural pole barn exterior Tennessee rural farm",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2267385442",
+      "https://img1.wsimg.com/isteam/getty/1370592230"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:02:39.617Z",
+    "lastUpdated": "2026-10-09T16:02:39.617Z",
+    "gettyId": "160112553",
+    "alternativeGettyIds": [
+      "2267385442",
+      "1370592230"
+    ]
+  },
+  "pages/pricing/custom-options": {
+    "requestedSize": {
+      "width": 800,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-d26428e6.png",
+    "searchQuery": "tennessee ag structures logo barn",
+    "alternatives": [
+      "/airo-assets/uploads/pages-pricing-custom-options-e0739d39.jpg",
+      "https://img1.wsimg.com/isteam/getty/1496528724",
+      "https://img1.wsimg.com/isteam/getty/2267385442",
+      "https://img1.wsimg.com/isteam/getty/160112553"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T16:02:41.430Z",
+    "lastUpdated": "2026-10-20T17:22:13.022Z",
+    "alternativeGettyIds": [
+      "",
+      "1496528724",
+      "2267385442",
+      "160112553"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-pricing-custom-options-e0739d39.jpg": "qj0ir7sndk_1791565255162_file_Kz8cBlLBdP.jpg"
+    },
+    "uploadContentHash": "0fdf44b48c2c0dc831d09f6a0d250d0ebe6fff1af6a17f63efec303d9f58558e",
+    "caption": "tennessee ag structures logo barn",
+    "resizedUrl": "/airo-assets/uploads/variants/017129d16d6fb3207fe968c236f20bcd.png",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/logo-vertical-d26428e6.png",
+      "sourceBytes": 186134,
+      "requestedSize": {
+        "width": 800,
+        "height": 500,
+        "fit": "cover"
+      }
+    }
+  },
+  "pages/pricing/card-40x50": {
+    "requestedSize": {
+      "width": 600,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2151191917",
+    "searchQuery": "large pole barn 40x50 agricultural building exterior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/174811128"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:02:42.589Z",
+    "lastUpdated": "2026-10-09T16:02:42.589Z",
+    "gettyId": "2151191917",
+    "alternativeGettyIds": [
+      "2180547833",
+      "174811128"
+    ]
+  },
+  "pages/about/values": {
+    "orientations": "square",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2149447323",
+    "searchQuery": "dairy cows lined up feeding barn",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-cat-horse-barn-0fdf44b4.jpg",
+      "https://img1.wsimg.com/isteam/getty/1568590556",
+      "https://img1.wsimg.com/isteam/getty/1811581551",
+      "https://img1.wsimg.com/isteam/getty/2166669313"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T16:24:45.328Z",
+    "lastUpdated": "2026-10-28T18:31:46.433Z",
+    "alternativeGettyIds": [
+      "",
+      "1568590556",
+      "1811581551",
+      "2166669313"
+    ],
+    "gettyId": "2149447323",
+    "caption": "dairy cows lined up feeding barn"
+  },
+  "pages/about/cookeville": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-cookeville-92a1eb7a.jpg",
+    "searchQuery": "horses standing near red barn shelter",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/121584078",
+      "/airo-assets/uploads/pages-about-cookeville-ebebf7b9.jpg",
+      "https://img1.wsimg.com/isteam/getty/2224664832",
+      "https://img1.wsimg.com/isteam/getty/2211065413",
+      "https://img1.wsimg.com/isteam/getty/1470846553",
+      "https://img1.wsimg.com/isteam/getty/2255403326"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T16:24:45.712Z",
+    "lastUpdated": "2026-10-28T18:29:38.487Z",
+    "alternativeGettyIds": [
+      "121584078",
+      "",
+      "2224664832",
+      "2211065413",
+      "1470846553",
+      "2255403326"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-about-cookeville-ebebf7b9.jpg": "qj0ir7sndk_1793211092330_file_7Jze3qWDq0.jpg",
+      "/airo-assets/uploads/pages-about-cookeville-92a1eb7a.jpg": "qj0ir7sndk_1793212178063_file_EXr1dwLkt-.jpg"
+    },
+    "caption": "horses standing outside red barn"
+  },
+  "pages/about/team-build": {
+    "requestedSize": {
+      "width": 700,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2167986788",
+    "searchQuery": "construction crew building pole barn framing rural",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2252767292",
+      "https://img1.wsimg.com/isteam/getty/2167987015"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:24:46.801Z",
+    "lastUpdated": "2026-10-09T16:24:46.801Z",
+    "gettyId": "2167986788",
+    "alternativeGettyIds": [
+      "2252767292",
+      "2167987015"
+    ]
+  },
+  "pages/about/hero": {
+    "requestedSize": {
+      "width": 1400,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1365940646",
+    "searchQuery": "Tennessee rural farmland aerial landscape rolling hills",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1365978740",
+      "https://img1.wsimg.com/isteam/getty/2267385442"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:24:47.148Z",
+    "lastUpdated": "2026-10-09T16:24:47.148Z",
+    "gettyId": "1365940646",
+    "alternativeGettyIds": [
+      "1365978740",
+      "2267385442"
+    ]
+  },
+  "pages/pricing/card-residential-shop": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1461316922",
+    "searchQuery": "hobby shop man cave workshop pole barn residential",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2151191917",
+      "https://img1.wsimg.com/isteam/getty/104104171"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:30:57.891Z",
+    "lastUpdated": "2026-10-09T16:30:57.891Z",
+    "gettyId": "1461316922",
+    "alternativeGettyIds": [
+      "2151191917",
+      "104104171"
+    ]
+  },
+  "pages/pricing/residential-hero": {
+    "requestedSize": {
+      "width": 1400,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/991204826",
+    "searchQuery": "residential pole barn garage workshop rural home exterior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1508897428"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:30:59.029Z",
+    "lastUpdated": "2026-10-09T16:30:59.029Z",
+    "gettyId": "991204826",
+    "alternativeGettyIds": [
+      "2180547833",
+      "1508897428"
+    ]
+  },
+  "pages/pricing/card-barndo-small": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2180551457",
+    "searchQuery": "barndominium small home metal siding front porch country",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2248254778",
+      "https://img1.wsimg.com/isteam/getty/2183830478",
+      "https://img1.wsimg.com/isteam/getty/2245036212",
+      "https://img1.wsimg.com/isteam/getty/1329309996"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:30:59.890Z",
+    "lastUpdated": "2026-10-09T16:43:16.869Z",
+    "gettyId": "2180551457",
+    "alternativeGettyIds": [
+      "2248254778",
+      "2183830478",
+      "2245036212",
+      "1329309996"
+    ]
+  },
+  "pages/pricing/barndominium-hero": {
+    "requestedSize": {
+      "width": 1400,
+      "height": 500,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2296047594",
+    "searchQuery": "barndominium house black metal roof wraparound porch rural",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2239866320",
+      "https://img1.wsimg.com/isteam/getty/2150737397",
+      "https://img1.wsimg.com/isteam/getty/2253834038",
+      "https://img1.wsimg.com/isteam/getty/1433092107"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:31:02.638Z",
+    "lastUpdated": "2026-10-09T16:43:19.469Z",
+    "gettyId": "2296047594",
+    "alternativeGettyIds": [
+      "2239866320",
+      "2150737397",
+      "2253834038",
+      "1433092107"
+    ]
+  },
+  "pages/pricing/card-barndo-large": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1297657041",
+    "searchQuery": "barndominium large two story metal home rural acreage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1402344190",
+      "https://img1.wsimg.com/isteam/getty/2008446712",
+      "https://img1.wsimg.com/isteam/getty/182407584"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:31:04.767Z",
+    "lastUpdated": "2026-10-09T16:43:21.272Z",
+    "gettyId": "1297657041",
+    "alternativeGettyIds": [
+      "2180547833",
+      "1402344190",
+      "2008446712",
+      "182407584"
+    ]
+  },
+  "pages/pricing/card-residential-garage": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1297656373",
+    "searchQuery": "residential detached garage workshop metal building exterior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/483876503"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:31:05.756Z",
+    "lastUpdated": "2026-10-09T16:31:05.756Z",
+    "gettyId": "1297656373",
+    "alternativeGettyIds": [
+      "2180547833",
+      "483876503"
+    ]
+  },
+  "pages/home/cat-residential": {
+    "requestedSize": {
+      "width": 400,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "vertical",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-cat-horse-barn-0fdf44b4.jpg",
+    "searchQuery": "red barn storing hay bales",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-cat-residential-138b4d3d.jpg",
+      "https://img1.wsimg.com/isteam/getty/2257760114",
+      "https://img1.wsimg.com/isteam/getty/1211174530",
+      "https://img1.wsimg.com/isteam/getty/2208918328",
+      "https://img1.wsimg.com/isteam/getty/1437707830"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T16:36:25.603Z",
+    "lastUpdated": "2026-10-16T03:06:27.789Z",
+    "alternativeGettyIds": [
+      "",
+      "",
+      "1211174530",
+      "2208918328",
+      "1437707830"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/pages-home-cat-residential-138b4d3d.jpg": "qj0ir7sndk_1791565199272_file_ARLhVIZyW9.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/b79e4553da43afc852bd27b5de16a47e.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/pages-home-cat-horse-barn-0fdf44b4.jpg",
+      "sourceBytes": 2303779,
+      "requestedSize": {
+        "width": 400,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "red barn storing hay bales"
+  },
+  "pages/pricing/card-barndo-1": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1364072726",
+    "searchQuery": "barndominium exterior metal home rural Tennessee countryside",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2267385442",
+      "https://img1.wsimg.com/isteam/getty/2261600830",
+      "https://img1.wsimg.com/isteam/getty/2246730646",
+      "https://img1.wsimg.com/isteam/getty/1496528724"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:51:25.989Z",
+    "lastUpdated": "2026-10-09T16:51:25.989Z",
+    "gettyId": "1364072726",
+    "alternativeGettyIds": [
+      "2267385442",
+      "2261600830",
+      "2246730646",
+      "1496528724"
+    ]
+  },
+  "pages/pricing/card-res-2": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2189492037",
+    "searchQuery": "three car detached garage pole barn residential property exterior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1402344188",
+      "https://img1.wsimg.com/isteam/getty/1276724617",
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1446559810"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:51:27.752Z",
+    "lastUpdated": "2026-10-09T16:51:27.752Z",
+    "gettyId": "2189492037",
+    "alternativeGettyIds": [
+      "1402344188",
+      "1276724617",
+      "2180547833",
+      "1446559810"
+    ]
+  },
+  "pages/pricing/card-res-1": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/615836956",
+    "searchQuery": "small detached garage metal building residential suburban",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2167571454",
+      "https://img1.wsimg.com/isteam/getty/2221899261",
+      "https://img1.wsimg.com/isteam/getty/1455374627",
+      "https://img1.wsimg.com/isteam/getty/1191772225"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:51:28.664Z",
+    "lastUpdated": "2026-10-09T16:51:28.664Z",
+    "gettyId": "615836956",
+    "alternativeGettyIds": [
+      "2167571454",
+      "2221899261",
+      "1455374627",
+      "1191772225"
+    ]
+  },
+  "pages/pricing/card-barndo-3": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1340540808",
+    "searchQuery": "barndominium large estate metal siding garage doors rural acreage",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1297656373",
+      "https://img1.wsimg.com/isteam/getty/483876503",
+      "https://img1.wsimg.com/isteam/getty/701108270"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:51:31.520Z",
+    "lastUpdated": "2026-10-09T16:51:31.520Z",
+    "gettyId": "1340540808",
+    "alternativeGettyIds": [
+      "2180547833",
+      "1297656373",
+      "483876503",
+      "701108270"
+    ]
+  },
+  "pages/pricing/card-res-3": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2257760114",
+    "searchQuery": "large workshop metal building rural property exterior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1297656373",
+      "https://img1.wsimg.com/isteam/getty/2269460494",
+      "https://img1.wsimg.com/isteam/getty/1508897428"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:51:33.348Z",
+    "lastUpdated": "2026-10-09T16:51:33.348Z",
+    "gettyId": "2257760114",
+    "alternativeGettyIds": [
+      "2180547833",
+      "1297656373",
+      "2269460494",
+      "1508897428"
+    ]
+  },
+  "pages/pricing/card-barndo-2": {
+    "requestedSize": {
+      "width": 700,
+      "height": 400,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2175972513",
+    "searchQuery": "barndominium modern black metal roof home driveway rural",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1401941689",
+      "https://img1.wsimg.com/isteam/getty/2167571454",
+      "https://img1.wsimg.com/isteam/getty/1394010549"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T16:51:34.028Z",
+    "lastUpdated": "2026-10-09T16:51:34.028Z",
+    "gettyId": "2175972513",
+    "alternativeGettyIds": [
+      "2180547833",
+      "1401941689",
+      "2167571454",
+      "1394010549"
+    ]
+  },
+  "imported/image-1791565036409": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1181159412",
+    "searchQuery": "red farmhouse autumn field forest",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1181159412"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/cat-barndominium",
+    "createdAt": "2026-10-09T16:57:16.410Z",
+    "lastUpdated": "2026-10-09T16:57:16.410Z",
+    "caption": "red farmhouse autumn field forest"
+  },
+  "generated/large-metal-equipment-storage-building-f-mcHHFf": {
+    "mediaType": "generated",
+    "currentUrl": "/airo-assets/uploads/large-metal-equipment-storage-building-f-J_6OSB.png",
+    "searchQuery": "metal equipment storage building farm",
+    "caption": "metal equipment storage building farm",
+    "alternatives": [],
+    "aiGeneratedUrls": [
+      "/airo-assets/uploads/large-metal-equipment-storage-building-f-J_6OSB.png"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T16:57:52.530Z",
+    "lastUpdated": "2026-10-09T16:57:52.530Z"
+  },
+  "imported/image-1791565140598": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1443060018",
+    "searchQuery": "blue tractor plowing field grain silos",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1443060018"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/cat-equipment",
+    "createdAt": "2026-10-09T16:59:00.599Z",
+    "lastUpdated": "2026-10-09T16:59:00.599Z",
+    "caption": "blue tractor plowing field grain silos"
+  },
+  "imported/image-1791565170161": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1211174530",
+    "searchQuery": "modern farmhouse with garage and landscaping",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1211174530"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/cat-residential",
+    "createdAt": "2026-10-09T16:59:30.161Z",
+    "lastUpdated": "2026-10-09T16:59:30.161Z",
+    "caption": "modern farmhouse with garage and landscaping"
+  },
+  "imported/image-1791565238913": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/866389152",
+    "searchQuery": "horse in barn stall looking out",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/866389152"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/cat-horse-barn",
+    "createdAt": "2026-10-09T17:00:38.914Z",
+    "lastUpdated": "2026-10-09T17:00:38.914Z",
+    "caption": "horse in barn stall looking out"
+  },
+  "imported/image-1791565768795": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1496528724",
+    "searchQuery": "red farmhouse autumn countryside landscape",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1496528724"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/pricing/custom-options",
+    "createdAt": "2026-10-09T17:09:28.795Z",
+    "lastUpdated": "2026-10-09T17:09:28.795Z",
+    "caption": "red farmhouse autumn countryside landscape"
+  },
+  "imported/image-1791565831621": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-pricing-custom-options-e0739d39.jpg",
+    "searchQuery": "red barn storing hay bales",
+    "alternatives": [
+      "/airo-assets/uploads/pages-pricing-custom-options-e0739d39.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/pricing/custom-options",
+    "createdAt": "2026-10-09T17:10:31.622Z",
+    "lastUpdated": "2026-10-09T17:10:31.622Z",
+    "caption": "red barn storing hay bales"
+  },
+  "gallery/ag-3": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1284072974",
+    "searchQuery": "stacked hay bales inside open barn",
+    "alternatives": [
+      "/airo-assets/uploads/gallery-ag-3-e7488ad7.jpg",
+      "https://img1.wsimg.com/isteam/getty/1483400562",
+      "https://img1.wsimg.com/isteam/getty/2224664832",
+      "https://img1.wsimg.com/isteam/getty/1403910927"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:27.527Z",
+    "lastUpdated": "2026-10-28T18:12:14.560Z",
+    "alternativeGettyIds": [
+      "",
+      "1483400562",
+      "2224664832",
+      "1403910927"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-ag-3-e7488ad7.jpg": "qj0ir7sndk_1791577365152_file_xibHs22jU7.jpg"
+    },
+    "gettyId": "1284072974",
+    "caption": "stacked hay bales inside open barn"
+  },
+  "gallery/barndo-2": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1146406264",
+    "searchQuery": "barndominium exterior wraparound porch metal siding country home",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1329309996"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T17:15:30.435Z",
+    "lastUpdated": "2026-10-09T17:15:30.435Z",
+    "gettyId": "1146406264",
+    "alternativeGettyIds": [
+      "2180547833",
+      "1329309996"
+    ]
+  },
+  "gallery/commercial-2": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/174811128",
+    "searchQuery": "barn under construction with boom lift",
+    "alternatives": [
+      "/airo-assets/uploads/gallery-commercial-2-c2ee3f61.jpg",
+      "https://img1.wsimg.com/isteam/getty/2269460494",
+      "https://img1.wsimg.com/isteam/getty/2255000729",
+      "https://img1.wsimg.com/isteam/getty/2216714097"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:31.509Z",
+    "lastUpdated": "2026-10-28T18:15:50.044Z",
+    "alternativeGettyIds": [
+      "",
+      "2269460494",
+      "2255000729",
+      "2216714097"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-commercial-2-c2ee3f61.jpg": "qj0ir7sndk_1791577376518_file_NTJUzRX_U4.jpg"
+    },
+    "gettyId": "174811128",
+    "caption": "barn under construction with boom lift"
+  },
+  "gallery/ag-1": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-ag-1-66fe16a0.jpg",
+    "searchQuery": "green metal garage building forest setting",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1297657041",
+      "https://img1.wsimg.com/isteam/getty/2261600830",
+      "https://img1.wsimg.com/isteam/getty/160112553",
+      "https://img1.wsimg.com/isteam/getty/1364072726"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:32.223Z",
+    "lastUpdated": "2026-10-09T20:23:48.042Z",
+    "alternativeGettyIds": [
+      "",
+      "2261600830",
+      "160112553",
+      "1364072726"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-ag-1-66fe16a0.jpg": "qj0ir7sndk_1791577427186_file_6MBYjG0CmE.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/9fa5e22ec52d66a9019a12ecfd6f9abc.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-ag-1-66fe16a0.jpg",
+      "sourceBytes": 1125982,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "green metal garage building forest setting"
+  },
+  "gallery/commercial-1": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-commercial-1-f473dfe0.jpg",
+    "searchQuery": "metal roof building aerial view forest",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2187643478",
+      "https://img1.wsimg.com/isteam/getty/2195731448",
+      "https://img1.wsimg.com/isteam/getty/2270763426"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:34.021Z",
+    "lastUpdated": "2026-10-09T20:21:30.029Z",
+    "alternativeGettyIds": [
+      "2187643478",
+      "2195731448",
+      "2270763426"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-commercial-1-f473dfe0.jpg": "qj0ir7sndk_1791565199272_file_ARLhVIZyW9.jpg"
+    },
+    "uploadContentHash": "138b4d3df39108583e58355aa4c678b2ceff963d9936dcc23186fdddf2732735",
+    "resizedUrl": "/airo-assets/uploads/variants/c66ae1e4c2ee5d4a447b222c25670139.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-commercial-1-f473dfe0.jpg",
+      "sourceBytes": 595556,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "metal roof building aerial view forest"
+  },
+  "gallery/ag-2": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-ag-2-107c2cd9.jpg",
+    "searchQuery": "large metal pole barn farm storage building rural",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/691309244",
+      "https://img1.wsimg.com/isteam/getty/1442883171",
+      "https://img1.wsimg.com/isteam/getty/1432205798"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:36.036Z",
+    "lastUpdated": "2026-10-09T20:23:22.947Z",
+    "alternativeGettyIds": [
+      "691309244",
+      "1442883171",
+      "1432205798"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-ag-2-107c2cd9.jpg": "qj0ir7sndk_1791577402305_file_CbgpE-JqcY.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/c110157645757160f235720ea04ad8f7.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-ag-2-107c2cd9.jpg",
+      "sourceBytes": 396842,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "abandoned metal shelter desert landscape"
+  },
+  "gallery/residential-1": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-residential-1-965026d0.jpg",
+    "searchQuery": "red barn garage door open ladder",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/991204826",
+      "https://img1.wsimg.com/isteam/getty/2167571454",
+      "https://img1.wsimg.com/isteam/getty/2180547833",
+      "https://img1.wsimg.com/isteam/getty/1297656373"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:39.192Z",
+    "lastUpdated": "2026-10-09T20:23:12.632Z",
+    "alternativeGettyIds": [
+      "",
+      "2167571454",
+      "2180547833",
+      "1297656373"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-residential-1-965026d0.jpg": "qj0ir7sndk_1791577391970_file_wLstAeIJjV.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/b84087dc0c3fa43112b629d47b26894b.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-residential-1-965026d0.jpg",
+      "sourceBytes": 454692,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "red metal barn garage door open"
+  },
+  "gallery/residential-2": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-residential-2-ad483271.jpg",
+    "searchQuery": "pole barn garage three car doors residential property exterior",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/184106163",
+      "https://img1.wsimg.com/isteam/getty/1448380929",
+      "https://img1.wsimg.com/isteam/getty/1429772902"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-09T17:15:39.609Z",
+    "lastUpdated": "2026-10-09T20:23:33.383Z",
+    "alternativeGettyIds": [
+      "184106163",
+      "1448380929",
+      "1429772902"
+    ],
+    "uploadSources": {
+      "/airo-assets/uploads/gallery-residential-2-ad483271.jpg": "qj0ir7sndk_1791577412663_file_d2Dw-Fsl4_.jpg"
+    },
+    "resizedUrl": "/airo-assets/uploads/variants/1ea39566b4f078b7362f4ecadc17fc4f.jpg",
+    "resizedFrom": {
+      "currentUrl": "/airo-assets/uploads/gallery-residential-2-ad483271.jpg",
+      "sourceBytes": 615304,
+      "requestedSize": {
+        "width": 800,
+        "height": 600,
+        "fit": "cover"
+      }
+    },
+    "caption": "modern garage with three doors forest setting"
+  },
+  "gallery/barndo-1": {
+    "requestedSize": {
+      "width": 800,
+      "height": 600,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2224014917",
+    "searchQuery": "barndominium black metal roof modern home rural driveway",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2180551457",
+      "https://img1.wsimg.com/isteam/getty/1508897428"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-09T17:15:40.688Z",
+    "lastUpdated": "2026-10-09T17:15:40.688Z",
+    "gettyId": "2224014917",
+    "alternativeGettyIds": [
+      "2180551457",
+      "1508897428"
+    ]
+  },
+  "imported/image-1791577290795": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2187643478",
+    "searchQuery": "industrial storage tanks waterfront facility sunset",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2187643478"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/commercial-1",
+    "createdAt": "2026-10-09T20:21:30.795Z",
+    "lastUpdated": "2026-10-09T20:21:30.795Z",
+    "caption": "industrial storage tanks waterfront facility sunset"
+  },
+  "imported/image-1791577325515": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2261600830",
+    "searchQuery": "rural farm road with barn mountains",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2261600830"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/ag-1",
+    "createdAt": "2026-10-09T20:22:05.516Z",
+    "lastUpdated": "2026-10-09T20:22:05.516Z",
+    "caption": "rural farm road with barn mountains"
+  },
+  "imported/image-1791577357573": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2167571454",
+    "searchQuery": "modern gray house with red accents driveway",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2167571454"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/residential-1",
+    "createdAt": "2026-10-09T20:22:37.573Z",
+    "lastUpdated": "2026-10-09T20:22:37.573Z",
+    "caption": "modern gray house with red accents driveway"
+  },
+  "imported/image-1792119978759": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-cat-equipment-7a0c531d.jpg",
+    "searchQuery": "self storage unit corridor with metal doors",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-cat-equipment-7a0c531d.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/cat-equipment",
+    "createdAt": "2026-10-16T03:06:18.759Z",
+    "lastUpdated": "2026-10-16T03:06:18.759Z",
+    "caption": "self storage unit corridor with metal doors"
+  },
+  "imported/image-1792119988558": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-cat-residential-138b4d3d.jpg",
+    "searchQuery": "metal roof barn structure aerial view",
+    "alternatives": [
+      "/airo-assets/uploads/pages-home-cat-residential-138b4d3d.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/home/cat-residential",
+    "createdAt": "2026-10-16T03:06:28.558Z",
+    "lastUpdated": "2026-10-16T03:06:28.558Z",
+    "caption": "metal roof barn structure aerial view"
+  },
+  "imported/image-1793211041727": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1568590556",
+    "searchQuery": "two businessmen shaking hands office",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1568590556"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/about/values",
+    "createdAt": "2026-10-28T18:10:41.727Z",
+    "lastUpdated": "2026-10-28T18:10:41.727Z",
+    "caption": "two businessmen shaking hands office"
+  },
+  "imported/image-1793211079832": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2211065413",
+    "searchQuery": "aerial lakeside homes sunset bridge",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2211065413"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/about/cookeville",
+    "createdAt": "2026-10-28T18:11:19.833Z",
+    "lastUpdated": "2026-10-28T18:11:19.833Z",
+    "caption": "aerial lakeside homes sunset bridge"
+  },
+  "imported/image-1793211134935": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-ag-3-e7488ad7.jpg",
+    "searchQuery": "two farmers walking out of barn",
+    "alternatives": [
+      "/airo-assets/uploads/gallery-ag-3-e7488ad7.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/ag-3",
+    "createdAt": "2026-10-28T18:12:14.935Z",
+    "lastUpdated": "2026-10-28T18:12:14.935Z",
+    "caption": "two farmers walking out of barn"
+  },
+  "imported/image-1793211350664": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/gallery-commercial-2-c2ee3f61.jpg",
+    "searchQuery": "blue metal warehouse building birds flying overhead",
+    "alternatives": [
+      "/airo-assets/uploads/gallery-commercial-2-c2ee3f61.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/commercial-2",
+    "createdAt": "2026-10-28T18:15:50.664Z",
+    "lastUpdated": "2026-10-28T18:15:50.664Z",
+    "caption": "blue metal warehouse building birds flying overhead"
+  },
+  "gallery/hay-barn-2": {
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/122829903",
+    "searchQuery": "round hay bales inside metal hay barn",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2183691566",
+      "https://img1.wsimg.com/isteam/getty/2155773947",
+      "https://img1.wsimg.com/isteam/getty/1442169412",
+      "https://img1.wsimg.com/isteam/getty/1342426178"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-28T18:17:59.658Z",
+    "lastUpdated": "2026-10-28T18:17:59.658Z",
+    "gettyId": "122829903",
+    "alternativeGettyIds": [
+      "2183691566",
+      "2155773947",
+      "1442169412",
+      "1342426178"
+    ]
+  },
+  "gallery/hay-barn-3": {
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2274093643",
+    "searchQuery": "hay bales stacked in open barn shed",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2123171435",
+      "https://img1.wsimg.com/isteam/getty/2171237610",
+      "https://img1.wsimg.com/isteam/getty/1217874680",
+      "https://img1.wsimg.com/isteam/getty/831291410",
+      "https://img1.wsimg.com/isteam/getty/978820428"
+    ],
+    "userModified": true,
+    "createdAt": "2026-10-28T18:18:01.494Z",
+    "lastUpdated": "2026-10-28T18:25:30.188Z",
+    "gettyId": "2274093643",
+    "alternativeGettyIds": [
+      "2123171435",
+      "2171237610",
+      "1217874680",
+      "831291410",
+      "978820428"
+    ],
+    "caption": "hay bales stacked in open barn shed"
+  },
+  "gallery/hay-barn-1": {
+    "orientations": "horizontal",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2171237610",
+    "searchQuery": "hay bales stored inside open pole barn farm",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/122829903",
+      "https://img1.wsimg.com/isteam/getty/1272685034",
+      "https://img1.wsimg.com/isteam/getty/1332363537",
+      "https://img1.wsimg.com/isteam/getty/1368550715"
+    ],
+    "userModified": false,
+    "createdAt": "2026-10-28T18:18:03.306Z",
+    "lastUpdated": "2026-10-28T18:18:03.306Z",
+    "gettyId": "2171237610",
+    "alternativeGettyIds": [
+      "122829903",
+      "1272685034",
+      "1332363537",
+      "1368550715"
+    ]
+  },
+  "imported/image-1793211930678": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2123171435",
+    "searchQuery": "stacked hay bales inside hoop barn",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2123171435"
+    ],
+    "userModified": false,
+    "displacedFrom": "gallery/hay-barn-3",
+    "createdAt": "2026-10-28T18:25:30.678Z",
+    "lastUpdated": "2026-10-28T18:25:30.678Z",
+    "caption": "stacked hay bales inside hoop barn"
+  },
+  "imported/image-1793212155046": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-cookeville-ebebf7b9.jpg",
+    "searchQuery": "stacked hay bales inside open barn",
+    "alternatives": [
+      "/airo-assets/uploads/pages-about-cookeville-ebebf7b9.jpg"
+    ],
+    "userModified": false,
+    "displacedFrom": "pages/about/cookeville",
+    "createdAt": "2026-10-28T18:29:15.046Z",
+    "lastUpdated": "2026-10-28T18:29:15.046Z",
+    "caption": "stacked hay bales inside open barn"
+  },
+  "pages/about/tennessee-ag-structures-crew-building-a-": {
+    "mediaType": "image",
+    "currentUrl": "https://media.gettyimages.com/id/102763259/photo/roofers-fastening.jpg?b=1&s=2048x2048&w=0&k=20&c=FUpIIxwWchF-tBmDzTuw3yQ_t4qiJA17SvjbrFvZSd4=",
+    "searchQuery": "two men roofing wooden building frame",
+    "alternatives": [
+      "https://media.gettyimages.com/id/102763259/photo/roofers-fastening.jpg?b=1&s=2048x2048&w=0&k=20&c=FUpIIxwWchF-tBmDzTuw3yQ_t4qiJA17SvjbrFvZSd4="
+    ],
+    "userModified": false,
+    "sourceRef": "src/pages/about.tsx:98",
+    "createdAt": "2026-10-28T18:32:54.269Z",
+    "lastUpdated": "2026-10-28T18:32:54.269Z",
+    "caption": "two men roofing wooden building frame"
+  }
+}
