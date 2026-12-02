@@ -1,0 +1,60 @@
+{
+  "heroHeadline": "Our Work",
+  "heroSub": "A look at barns, commercial buildings, and residential structures we've built across Tennessee.",
+  "ctaHeadline": "Ready to Build Yours?",
+  "ctaSub": "Every structure we build is custom to your land and your needs. Get a free estimate today.",
+  "ctaButton": "Call Now for Your Free Quote",
+  "phone": "931-277-6349",
+  "photos": [
+    {
+      "id": "ag-1",
+      "src": "/airo-assets/images/gallery/ag-1",
+      "alt": "Agricultural pole barn exterior"
+    },
+    {
+      "id": "commercial-1",
+      "src": "/airo-assets/images/gallery/commercial-1",
+      "alt": "Commercial metal building"
+    },
+    {
+      "id": "residential-1",
+      "src": "/airo-assets/images/gallery/residential-1",
+      "alt": "Residential detached garage"
+    },
+    {
+      "id": "ag-2",
+      "src": "/airo-assets/images/gallery/ag-2",
+      "alt": "Pole barn hay storage"
+    },
+    {
+      "id": "commercial-2",
+      "src": "/airo-assets/images/gallery/commercial-2",
+      "alt": "Commercial warehouse building"
+    },
+    {
+      "id": "residential-2",
+      "src": "/airo-assets/images/gallery/residential-2",
+      "alt": "Three-car garage pole barn"
+    },
+    {
+      "id": "ag-3",
+      "src": "/airo-assets/images/gallery/ag-3",
+      "alt": "Farm storage barn interior"
+    },
+    {
+      "id": "hay-barn-1",
+      "src": "/airo-assets/images/gallery/hay-barn-1",
+      "alt": "Hay bales stored under open pole barn roof"
+    },
+    {
+      "id": "hay-barn-2",
+      "src": "/airo-assets/images/gallery/hay-barn-2",
+      "alt": "Round hay bales stacked inside hay barn"
+    },
+    {
+      "id": "hay-barn-3",
+      "src": "/airo-assets/images/gallery/hay-barn-3",
+      "alt": "Square hay bales stacked in open front barn"
+    }
+  ]
+}

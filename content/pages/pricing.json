@@ -1,0 +1,310 @@
+{
+  "phone": "931-277-6349",
+  "tabs": [
+    "Agricultural",
+    "Residential",
+    "TAEP"
+  ],
+  "commonSizesNote": "These are our most commonly requested pole barn sizes — but we build to any dimension. Need something bigger, smaller, or completely custom? Just ask.",
+  "heroImages": {
+    "agricultural": "/airo-assets/images/pages/pricing/ag-hero",
+    "commercial": "/airo-assets/images/pages/pricing/commercial-hero",
+    "residential": "/airo-assets/images/pages/pricing/residential-hero",
+    "taep": "/airo-assets/images/pages/pricing/ag-hero"
+  },
+  "agricultural": {
+    "heroHeadline": "Agricultural",
+    "heroSub": "Built for Tennessee farmers and landowners. From hay storage to horse barns, we design and build structures that work as hard as you do.",
+    "buildings": [
+      {
+        "id": "ag-1",
+        "size": "30x40",
+        "sqft": "1,200 sq ft",
+        "price": "$10,800",
+        "tag": "Small",
+        "image": "/airo-assets/images/pages/pricing/card-30x40",
+        "description": "A solid, no-frills structure perfect for hay storage, small equipment, or a basic livestock shelter.",
+        "features": [
+          "Open span interior",
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "ag-2",
+        "size": "40x40",
+        "sqft": "1,600 sq ft",
+        "price": "$14,400",
+        "tag": "Medium",
+        "image": "/airo-assets/images/pages/pricing/card-40x40",
+        "description": "Our most requested size. Plenty of room for multiple vehicles, a horse stall setup, or a combination use barn.",
+        "features": [
+          "Open span interior",
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "ag-3",
+        "size": "40x50",
+        "sqft": "2,000 sq ft",
+        "price": "$18,000",
+        "tag": "Large",
+        "image": "/airo-assets/images/pages/pricing/card-40x50",
+        "description": "Maximum versatility for larger operations — horse barns, hay storage, and equipment storage.",
+        "features": [
+          "Open span interior",
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      }
+    ],
+    "customHeadline": "Need Something Different?",
+    "customSub": "We build to any size, any layout. Tell us what you need and we'll design it from scratch — no cookie-cutter packages. Pricing for add-ons is quoted separately and is subject to change based on materials and project scope.",
+    "customOptions": [
+      {
+        "id": "co-1",
+        "label": "Enclosed Walls",
+        "desc": "Full perimeter metal siding for weather protection and security."
+      },
+      {
+        "id": "co-4",
+        "label": "Windows",
+        "desc": "Natural light and ventilation in any quantity or placement."
+      },
+      {
+        "id": "co-5",
+        "label": "Insulation",
+        "desc": "Wall and ceiling insulation packages for climate control."
+      },
+      {
+        "id": "co-7",
+        "label": "Lean-To Addition",
+        "desc": "Extend your structure with a covered lean-to on any side."
+      },
+      {
+        "id": "co-8",
+        "label": "Custom Stalls",
+        "desc": "Horse stall framing, gates, and tack room partitions."
+      }
+    ]
+  },
+  "commercial": {
+    "heroHeadline": "Commercial",
+    "heroSub": "Durable, wide-span commercial structures built for Tennessee businesses. Equipment yards, contractor shops, storage facilities — we build it right.",
+    "buildings": [
+      {
+        "id": "com-1",
+        "size": "30x40",
+        "sqft": "1,200 sq ft",
+        "price": "$10,800",
+        "tag": "Small Shop",
+        "image": "/airo-assets/images/pages/pricing/card-30x40",
+        "description": "Ideal for a contractor shop, small storage facility, or a covered equipment yard.",
+        "features": [
+          "Open span interior",
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "com-2",
+        "size": "40x40",
+        "sqft": "1,600 sq ft",
+        "price": "$14,400",
+        "tag": "Most Popular",
+        "image": "/airo-assets/images/pages/pricing/card-40x40",
+        "description": "The go-to size for small businesses — fleet storage, inventory warehousing, or a full-service shop.",
+        "features": [
+          "Open span interior",
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "com-3",
+        "size": "40x50",
+        "sqft": "2,000 sq ft",
+        "price": "$18,000",
+        "tag": "Large Facility",
+        "image": "/airo-assets/images/pages/pricing/card-40x50",
+        "description": "Room for heavy equipment, multiple bays, or a large-scale storage and distribution operation.",
+        "features": [
+          "Open span interior",
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      }
+    ],
+    "customHeadline": "Custom Commercial Builds",
+    "customSub": "Got a specific footprint, clearance height, or layout in mind? We'll work with you to design a commercial structure that fits your operation exactly. Pricing for add-ons is quoted separately and is subject to change based on materials and project scope.",
+    "customOptions": [
+      {
+        "id": "cc-1",
+        "label": "Roll-Up Doors",
+        "desc": "Commercial-grade overhead doors in any width for drive-through access."
+      },
+      {
+        "id": "cc-2",
+        "label": "High Clearance",
+        "desc": "Eave heights up to 20'+ for tall equipment or mezzanine levels."
+      },
+      {
+        "id": "cc-3",
+        "label": "Finished Concrete",
+        "desc": "Heavy-duty slab poured and finished for commercial loads."
+      },
+      {
+        "id": "cc-4",
+        "label": "Insulation Package",
+        "desc": "Full wall and ceiling insulation for climate-controlled facilities."
+      },
+      {
+        "id": "cc-5",
+        "label": "Electrical Rough-In",
+        "desc": "Panel and conduit prep for your licensed electrician."
+      },
+      {
+        "id": "cc-6",
+        "label": "Office Buildout",
+        "desc": "Framed interior office space with drywall and HVAC rough-in."
+      },
+      {
+        "id": "cc-7",
+        "label": "Skylights",
+        "desc": "Natural light panels in the roof for energy savings."
+      },
+      {
+        "id": "cc-8",
+        "label": "Multiple Bays",
+        "desc": "Divided interior bays for multi-tenant or multi-use layouts."
+      }
+    ]
+  },
+  "residential": {
+    "heroHeadline": "Residential",
+    "heroSub": "Need extra storage, a workshop, or a garage? We build residential pole barns that look great on your property and hold up for decades.",
+    "buildings": [
+      {
+        "id": "res-1",
+        "size": "24x24",
+        "sqft": "576 sq ft",
+        "price": "$7,200",
+        "tag": "2-Car Garage",
+        "image": "/airo-assets/images/pages/pricing/card-residential-garage",
+        "description": "A clean, solid 2-car garage or storage building. Perfect for a residential lot with room to spare.",
+        "features": [
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "res-2",
+        "size": "30x40",
+        "sqft": "1,200 sq ft",
+        "price": "$10,800",
+        "tag": "Most Popular",
+        "image": "/airo-assets/images/pages/pricing/card-30x40",
+        "description": "Our most popular residential size — room for 3 vehicles, a workshop, or a combination garage and storage area.",
+        "features": [
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "res-3",
+        "size": "30x50",
+        "sqft": "1,500 sq ft",
+        "price": "$13,500",
+        "tag": "Workshop",
+        "image": "/airo-assets/images/pages/pricing/card-residential-shop",
+        "description": "A serious workshop or hobby space — plenty of room for tools, vehicles, and a dedicated work area.",
+        "features": [
+          "Posts and roof structure",
+          "Gable ends included",
+          "Site delivery included"
+        ]
+      }
+    ],
+    "customHeadline": "Make It Your Own",
+    "customSub": "Every residential build is customized to your property and your needs. We'll help you figure out the right size, layout, and options. Pricing for add-ons is quoted separately and is subject to change based on materials and project scope.",
+    "customOptions": [
+      {
+        "id": "rc-1",
+        "label": "Overhead Doors",
+        "desc": "Single or double garage doors in standard or custom sizes."
+      },
+      {
+        "id": "rc-3",
+        "label": "Windows",
+        "desc": "Add natural light and ventilation wherever you need it."
+      },
+      {
+        "id": "rc-4",
+        "label": "Insulation",
+        "desc": "Wall and ceiling insulation for a comfortable workspace year-round."
+      },
+      {
+        "id": "rc-6",
+        "label": "Lean-To Addition",
+        "desc": "Covered lean-to on any side for extra covered storage."
+      },
+      {
+        "id": "rc-7",
+        "label": "Color Choices",
+        "desc": "Pick your metal color from our full color chart — no upcharge."
+      },
+      {
+        "id": "rc-8",
+        "label": "Wainscoting",
+        "desc": "Two-tone metal siding for a sharp, finished look."
+      }
+    ]
+  },
+  "taep": {
+    "heroHeadline": "TAEP Pole Barns",
+    "heroSub": "Tennessee AG Structures builds to the specifications required by the Tennessee Agricultural Enhancement Program (TAEP). We know what the program requires — and we build to those standards from day one.",
+    "whatIsHeadline": "What Is TAEP?",
+    "whatIsBody": [
+      {
+        "id": "taep-p1",
+        "text": "The Tennessee Agricultural Enhancement Program (TAEP) is a state-funded cost-share program administered by the Tennessee Department of Agriculture. It helps Tennessee farmers offset the cost of approved agricultural infrastructure improvements — including pole barns, hay storage, and equipment shelters."
+      },
+      {
+        "id": "taep-p2",
+        "text": "Eligible participants can receive reimbursement for a portion of their building costs after the project is completed and inspected. Reimbursement rates and caps vary by practice and county, so it pays to plan ahead."
+      },
+      {
+        "id": "taep-p3",
+        "text": "We've helped landowners across the Upper Cumberland navigate the TAEP process from start to finish. We know what the program requires, and we build to those specs from day one."
+      }
+    ],
+    "howWeHelpHeadline": "How We Help",
+    "howWeHelpItems": [
+      {
+        "id": "th-1",
+        "label": "Built to TAEP Specs",
+        "desc": "We design and build to meet TAEP practice standards so your project qualifies for reimbursement."
+      },
+      {
+        "id": "th-4",
+        "label": "Approved Practice Types",
+        "desc": "Our structures qualify under multiple TAEP practices including hay storage, livestock shelters, and equipment buildings."
+      }
+    ],
+    "ctaNote": "Contact the Tennessee Department of Agriculture to confirm your eligibility and current cost-share rates before starting your project.",
+    "ctaButton": "Ask Us About TAEP"
+  },
+  "ctaHeadline": "Ready for Your Free Estimate?",
+  "ctaSub": "Tell us your size, your site, and what you need — we'll give you a straight number with no pressure.",
+  "ctaButton": "Request a Free Quote",
+  "ctaPhoneLabel": "Or call us directly"
+}

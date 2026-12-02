@@ -1,0 +1,115 @@
+{
+  "heroHeadline": "Built by Tennesseans, for Tennesseans",
+  "heroSub": "We're a locally-owned pole barn company based in Crossville, TN — building agricultural, and residential buildings across the state!",
+  "storyHeadline": "Our Story",
+  "storyBody": [
+    {
+      "id": "p1",
+      "text": "Tennessee AG Structures started with a simple idea: give Tennessee landowners a builder they could actually trust. No out-of-state crews, no hidden fees, no pressure tactics — just honest work at a fair price."
+    },
+    {
+      "id": "p2",
+      "text": "Our agricultural builds qualify for Tennessee's cost-share program."
+    },
+    {
+      "id": "p3",
+      "text": "From a 30x40 hay barn in White County to a 60x80 commercial shop in Overton County, every structure we build is engineered for Tennessee weather and built to last."
+    }
+  ],
+  "valuesHeadline": "The Tennessee AG Difference",
+  "valuesSub": "Six reasons landowners across the state choose us over the competition.",
+  "values": [
+    {
+      "id": "v1",
+      "num": "01",
+      "title": "TAEP-Approved Builder",
+      "desc": "We can build to the Tennessee's Agricultural Enhancement Program specs— your ag build may qualify for significant cost-share funding."
+    },
+    {
+      "id": "v2",
+      "num": "02",
+      "title": "100% Local Crew",
+      "desc": "Every nail is driven by a Tennessee crew member. No subcontractors, no out-of-state labor — just local people who stand behind their work."
+    },
+    {
+      "id": "v3",
+      "num": "03",
+      "title": "Transparent Pricing",
+      "desc": "We give you a real number upfront. No surprise change orders, no bait-and-switch packages — what we quote is what you pay."
+    },
+    {
+      "id": "v4",
+      "num": "04",
+      "title": "Built for Tennessee Weather",
+      "desc": "Our structures are engineered for local wind and snow loads. We don't cut corners on materials because we know what Tennessee weather can do."
+    },
+    {
+      "id": "v5",
+      "num": "05",
+      "title": "12-County Service Area",
+      "desc": "We serve many counties across the state of Tennessee!"
+    },
+    {
+      "id": "v6",
+      "num": "06",
+      "title": "TAEP Paperwork Handled",
+      "desc": "Every building is customized to fit your property, your needs, and your budget -- never a one-size-fits-all solution."
+    }
+  ],
+  "serviceAreaHeadline": "Serving Counties Across the state of Tennessee!",
+  "serviceAreaSub": "Based in Crossville, we travel throughout Middle and Eastern Tennessee. If you're within our service area, we'll come to your land, walk the site, and give you a straight quote.",
+  "counties": [
+    {
+      "id": "c1",
+      "name": "Putnam"
+    },
+    {
+      "id": "c2",
+      "name": "White"
+    },
+    {
+      "id": "c3",
+      "name": "Cumberland"
+    },
+    {
+      "id": "c4",
+      "name": "Overton"
+    },
+    {
+      "id": "c5",
+      "name": "Jackson"
+    },
+    {
+      "id": "c6",
+      "name": "Clay"
+    },
+    {
+      "id": "c7",
+      "name": "Pickett"
+    },
+    {
+      "id": "c8",
+      "name": "Fentress"
+    },
+    {
+      "id": "c9",
+      "name": "DeKalb"
+    },
+    {
+      "id": "c10",
+      "name": "Smith"
+    },
+    {
+      "id": "c11",
+      "name": "Macon"
+    },
+    {
+      "id": "c12",
+      "name": "Van Buren"
+    }
+  ],
+  "ctaHeadline": "Ready to Start Your Build?",
+  "ctaSub": "Tell us what you need — we'll get back to you fast with a straight number and no pressure.",
+  "ctaButton": "Call Now for Your Free Quote",
+  "phone": "931-277-6349"
+}

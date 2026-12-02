@@ -1,0 +1,157 @@
+{
+  "hero": {
+    "eyebrow": "Tennessee",
+    "headline": "Find the Structure That Fits Your Land",
+    "subheadline": "Tennessee AG Structures builds barns and agricultural buildings for rural landowners and homesteaders across Tennessee.  Quality materials, local crew, no surprises.",
+    "ctaPrimary": "Get a Free Quote",
+    "ctaSecondary": "View Pricing"
+  },
+  "categories": [
+    {
+      "id": "cat-1",
+      "title": "Agricultural",
+      "description": "Horse barns, hay storage, equipment shelters, and livestock buildings built for Tennessee farmers and landowners.",
+      "link": "/pricing?tab=Agricultural"
+    },
+    {
+      "id": "cat-3",
+      "title": "Residential",
+      "description": "Detached garages, workshops, and hobby buildings that look great on your property and hold up for decades.",
+      "link": "/pricing?tab=Residential"
+    },
+    {
+      "id": "cat-4",
+      "title": "TAEP",
+      "description": "We build to Tennessee Agricultural Enhancement Program specs — ask us about cost-share reimbursement for your ag build.",
+      "link": "/pricing?tab=TAEP"
+    }
+  ],
+  "difference": {
+    "label": "The Tennessee AG Difference",
+    "heading": "Why Landowners Across Tennessee Choose Us",
+    "subheading": "We're not a national franchise. We're your neighbors — and we build like it.",
+    "points": [
+      {
+        "id": "diff-1",
+        "title": "Local Crew, Local Knowledge",
+        "body": "Every build is done by our own team — people who know Tennessee land, Tennessee weather, and what it takes to build something that lasts."
+      },
+      {
+        "id": "diff-2",
+        "title": "Straight-Talking Quotes",
+        "body": "No hidden fees, no bait-and-switch. We give you a clear price upfront and stick to it."
+      },
+      {
+        "id": "diff-3",
+        "title": "We Keep You in the Loop",
+        "body": "From the first call to the final walkthrough, we communicate every step of the way. You'll always know where your project stands."
+      },
+      {
+        "id": "diff-4",
+        "title": "Built to Last Generations",
+        "body": "We use quality materials and proven construction methods so your structure is still standing strong 30 years from now."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": "test-1",
+      "quote": "Tennessee AG Structures built our horse barn last spring and we couldn't be happier. They showed up on time, kept us in the loop the whole way, and the quality is second to none.",
+      "author": "James & Linda Whitfield",
+      "location": "Putnam County, TN",
+      "rating": 5
+    },
+    {
+      "id": "test-2",
+      "quote": "From the first call to the final walkthrough, these guys were professional and easy to work with. Our equipment barn turned out better than we imagined.",
+      "author": "Bobby Ray Hensley",
+      "location": "White County, TN",
+      "rating": 5
+    },
+    {
+      "id": "test-3",
+      "quote": "Best decision we made for our property. The crew was fast, clean, and knew exactly what they were doing. We'll be calling them again for our next build.",
+      "author": "Tammy & Dale Odom",
+      "location": "Overton County, TN",
+      "rating": 5
+    }
+  ],
+  "stats": [
+    {
+      "id": "stat-1",
+      "value": "150+",
+      "label": "Structures Built"
+    },
+    {
+      "id": "stat-2",
+      "value": "10+",
+      "label": "Years in Business"
+    },
+    {
+      "id": "stat-3",
+      "value": "12",
+      "label": "Counties Served"
+    },
+    {
+      "id": "stat-4",
+      "value": "100%",
+      "label": "Local Crew"
+    }
+  ],
+  "pricing": {
+    "label": "Transparent Pricing",
+    "heading": "Simple Starting Prices",
+    "subheading": "No surprises. No hidden fees. Just honest numbers from a local crew.",
+    "packages": [
+      {
+        "id": "pkg-1",
+        "name": "Starter Barn",
+        "size": "30x40",
+        "price": "$10,800",
+        "description": "Perfect for hay storage, small equipment, or a basic livestock shelter.",
+        "features": [
+          "Open span interior",
+          "Metal roof & siding",
+          "1 entry door",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "pkg-2",
+        "name": "Most Popular",
+        "size": "40x40",
+        "price": "$14,400",
+        "description": "Our most requested size — room for vehicles, horse stalls, or combination use.",
+        "features": [
+          "Open span interior",
+          "Metal roof & siding",
+          "2 entry doors",
+          "Site delivery included"
+        ]
+      },
+      {
+        "id": "pkg-3",
+        "name": "Best Value",
+        "size": "40x50",
+        "price": "$18,000",
+        "description": "Maximum versatility for larger agricultural or commercial operations.",
+        "features": [
+          "Open span interior",
+          "Metal roof & siding",
+          "2 entry doors",
+          "Site delivery included"
+        ]
+      }
+    ],
+    "cta": "See All Pricing & Options",
+    "note": "Prices are starting points. Final cost depends on site, options, and size. Free estimates always."
+  },
+  "cta": {
+    "eyebrow": "Ready to Build?",
+    "heading": "Get Your Free Estimate Today",
+    "subheading": "Tell us your size, your site, and what you need. We'll give you a straight number — no pressure, no obligation.",
+    "button": "Request a Free Quote",
+    "phone": "931-277-6349",
+    "phoneLabel": "Or call us directly"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "heroHeadline": "Get Your Free Quote",
+  "heroSub": "Tell us what you need and we'll get back to you with a straight number — no pressure, no obligation.",
+  "phone": "931-277-6349",
+  "email": "info@tnagstructures.com",
+  "address": "157 Lantana Rd \n\nCrossville, TN 38555",
+  "serviceArea": "Serving the State of Tennessee",
+  "formHeadline": "Request a Free Estimate",
+  "formSub": "Fill out the form below and we'll follow up within one business day.",
+  "successHeadline": "We Got Your Request!",
+  "successBody": "Thanks for reaching out. We'll be in touch within one business day with your free estimate.",
+  "buildingTypes": [
+    "Agricultural / Pole Barn",
+    "Commercial Building",
+    "Residential Garage / Workshop",
+    "TAEP-Approved Build",
+    "Not Sure Yet"
+  ],
+  "howDidYouHear": [
+    "Google Search",
+    "Word of Mouth",
+    "Facebook",
+    "Drove By",
+    "Other"
+  ]
+}
