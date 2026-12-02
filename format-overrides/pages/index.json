@@ -1,0 +1,21 @@
+{
+  "overrides": {
+    "352552": {
+      "marks": {
+        "bold": false,
+        "color": "#f27510",
+        "italic": false
+      },
+      "target": {
+        "contentKey": "home.hero.eyebrow",
+        "contentKeyTemplate": null,
+        "expressionHash": null,
+        "file": "src/pages/index.tsx",
+        "sourceKind": "content-key",
+        "tagName": "p"
+      },
+      "updatedAt": "2026-10-16T03:27:29.969Z"
+    }
+  },
+  "version": 1
+}
